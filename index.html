@@ -3,15 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Syed Usman | AI/ML Engineer</title>
+    <title>Syed Usman | AI/ML Engineer, web developer, content automator</title>
     <meta
       name="description"
-      content="Syed Usman builds AI assistants, computer vision systems, and full-stack ML products for practical problems."
+      content="Syed Usman, AI/ML Engineer in Bangalore. RAG and Text-to-SQL assistants, computer vision, full-stack web development and AI content automation, built with Claude Code."
     />
+    <meta property="og:title" content="Syed Usman | AI/ML Engineer" />
+    <meta
+      property="og:description"
+      content="Assistants that show their sources, pipelines that make the content, and the websites they live on."
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <link
@@ -22,289 +29,334 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="styles.css" />
+    <noscript><style>body:not(.nerd) .nerd-only { display: revert !important; } .mode-switch, .mode-hint { display: none !important; }</style></noscript>
   </head>
-  <body class="business-page">
-    <header class="site-header">
-      <a class="mark" href="#hero" aria-label="Syed Usman home">SU</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
-          <span class="sr-only">Toggle navigation</span>
-          <span></span><span></span><span></span>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="top">
+      <a class="logo" href="#hero" aria-label="Syed Usman, back to top">Syed Usman<span aria-hidden="true">.</span></a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-controls="nav-list" aria-expanded="false">
+          <span class="sr-only">Open menu</span><i class="fa-solid fa-bars" aria-hidden="true"></i>
         </button>
-        <ul id="primary-navigation">
-          <li><a href="#capabilities">Capabilities</a></li>
+        <ul id="nav-list">
+          <li><a href="#now">Now</a></li>
           <li><a href="#work">Work</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#uses">Uses</a></li>
+          <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><a class="route-pill" href="technical.html">Developer View <i class="fa-solid fa-arrow-right"></i></a></li>
         </ul>
       </nav>
+      <div class="mode-switch" role="group" aria-label="How much detail do you want?">
+        <button type="button" data-mode="tldr" aria-pressed="true">TL;DR</button>
+        <button type="button" data-mode="nerd" aria-pressed="false">Nerd mode</button>
+      </div>
     </header>
 
-    <main>
-      <section id="hero" class="hero-editorial section">
-        <div class="hero-orbit" aria-hidden="true"></div>
-        <div class="availability">Available for AI/ML projects</div>
-        <h1>AI that finds answers.<br /><em>Vision that understands motion.</em></h1>
-        <p class="intro">
-          Hello, I am <strong>Syed Usman</strong>, an AI/ML Engineer and Full-Stack Developer
-          from Bangalore, building assistants and computer vision products that make useful
-          decisions easier.
-        </p>
-        <div class="hero-actions">
-          <a class="button" href="#work">View My Work <i class="fa-solid fa-arrow-right"></i></a>
-          <a class="inline-link" href="mailto:syed18usman18@gmail.com">syed18usman18@gmail.com</a>
-        </div>
-        <div class="horizon" aria-hidden="true"></div>
-      </section>
-
-      <section id="capabilities" class="framed-section section">
-        <div class="section-label"><span>01</span> Capabilities</div>
-        <div class="section-heading centered">
-          <h2>Making intelligent systems<br /><em>practical to use.</em></h2>
-          <p>Same technical depth, translated into outcomes your team can actually act on.</p>
-        </div>
-        <div class="bento-grid">
-          <article class="bento large">
-            <p class="mono-label">Conversational AI</p>
-            <h3>Assistants built for the kind of answer you need.</h3>
-            <p>
-              Guided rule-based bots, meaning-aware semantic search, natural LLM assistants,
-              database questions with Text-to-SQL, and document-grounded answers with RAG.
-            </p>
-            <div class="chip-row">
-              <span>Customer Support</span><span>Internal Knowledge</span><span>Analytics</span>
-            </div>
-          </article>
-          <article class="bento visual">
-            <p class="mono-label">Computer Vision</p>
-            <div class="vision-signal" aria-hidden="true">
-              <span></span><span></span><span></span><span></span>
-            </div>
-            <h3>Video into measurable events.</h3>
-            <p>Detection, tracking, pose estimation, fatigue signals, and movement analysis.</p>
-          </article>
-          <article class="bento">
-            <p class="mono-label">Structured Data</p>
-            <h3>Ask a business question. Get a chart-ready answer.</h3>
-            <p>Text-to-SQL analytics for teams who need insight without writing queries.</p>
-          </article>
-          <article class="bento">
-            <p class="mono-label">Unstructured Data</p>
-            <h3>Make reports and documents searchable.</h3>
-            <p>RAG-based assistants that retrieve evidence before they answer.</p>
-          </article>
-          <article class="bento accent">
-            <p class="mono-label">For Engineers</p>
-            <h3>Want methods, models, and architecture?</h3>
-            <a href="technical.html">Open the developer portfolio <i class="fa-solid fa-arrow-right"></i></a>
-          </article>
-        </div>
-      </section>
-
-      <section id="work" class="framed-section section work-section">
-        <div class="section-label"><span>02</span> Selected Work</div>
-        <div class="section-heading split">
-          <h2>Work that moves<br /><em>from model to product.</em></h2>
-          <p>
-            Projects across safety, enterprise workflows, education, sport, and analytics.
+    <main id="main">
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="hero-main">
+          <p class="status"><span class="dot" aria-hidden="true"></span> Open to AI/ML and full-stack roles</p>
+          <h1>I build AI that <span class="hl">shows its sources</span>, pipelines that make the content, and the websites they live on.</h1>
+          <p class="lede">
+            I'm an AI/ML Engineer in Bangalore. By day I build RAG and Text-to-SQL assistants and
+            computer vision systems. By night I run a 27K-follower Instagram page on an automated
+            content pipeline and build client websites like Renovara. Sleep is on the roadmap.
           </p>
+          <div class="actions">
+            <a class="btn" href="#work">See the work <i class="fa-solid fa-arrow-down"></i></a>
+            <a class="btn line" href="mailto:syed18usman18@gmail.com">Email me</a>
+            <a class="icon" href="https://github.com/syedusman-create" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a class="icon" href="https://www.linkedin.com/in/syed-usman-8a0903372" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <p class="mode-hint">Recruiter? <strong>TL;DR</strong> is for you. Engineer? Flip on <strong>Nerd mode</strong> up top for architecture and stack details.</p>
         </div>
-        <div class="projects-list">
-          <article class="project-feature">
-            <div class="project-number">01</div>
-            <div class="project-content">
-              <p class="mono-label">Industry Client Project | E2E Rosh IT Solutions</p>
-              <h3>Industrial Safety Vision Platform</h3>
-              <p>
-                Built computer vision modules for safety monitoring in an industrial environment:
-                driver fatigue detection, worker proximity monitoring, oil leak detection, and
-                pose-based fall alerts.
-              </p>
-              <div class="chip-row">
-                <span>Computer Vision</span><span>MediaPipe</span><span>Pose Estimation</span><span>FastAPI</span>
-              </div>
+
+        <aside class="hero-side" aria-label="Quick facts">
+          <dl class="facts">
+            <div><dt>Now</dt><dd>AI/ML Engineer Intern, E2E Rosh IT Solutions</dd></div>
+            <div><dt>Since</dt><dd>January 2026</dd></div>
+            <div><dt>Builds with</dt><dd>Python, TypeScript, JavaScript, SQL, LangChain, Claude Code</dd></div>
+            <div><dt>Based in</dt><dd>Bangalore, India</dd></div>
+          </dl>
+          <div class="term" role="img" aria-label="Terminal joke: git blame on a production bug says it was the intern, and I am the intern. Open to work: true.">
+            <pre aria-hidden="true"><code><span class="p">$</span> git blame production_bug.py
+"It was the intern."
+<span class="c"># I am the intern.</span>
+<span class="p">$</span> echo $OPEN_TO_WORK
+<span class="g">true</span><span class="caret"></span></code></pre>
+          </div>
+        </aside>
+      </section>
+
+      <!-- NOW -->
+      <section id="now" class="band">
+        <div class="wrap">
+          <header class="head">
+            <h2>Now</h2>
+            <p>What I'm working on this month, so you don't have to ask "so what are you up to these days?"</p>
+          </header>
+          <ul class="now-list">
+            <li><strong>Shipping AI at work.</strong> RAG, Text-to-SQL and multi-agent routing at E2E Rosh IT Solutions.</li>
+            <li><strong>Building Bakaya.</strong> A payment checker for Meesho sellers, now looking for its first real seller to test it.</li>
+            <li><strong>Running warriormen7.</strong> A men's self-improvement page I'm turning into an automated content machine, with YouTube next.</li>
+            <li><strong>Delivering Renovara.</strong> A client website my team and I built, from first design to live demo.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- WORK -->
+      <section id="work" class="wrap section">
+        <header class="head">
+          <h2>Selected work</h2>
+          <p>The two big ones get a proper case study. The rest get one honest line and a joke.</p>
+        </header>
+
+        <article class="case">
+          <div class="case-meta">
+            <p class="kicker"><span class="live" aria-hidden="true"></span> Flagship, live demo</p>
+            <h3>Enterprise RAG &amp; SQL Copilot</h3>
+            <p class="quip">It decides whether your question needs a document or a database, so you don't have to.</p>
+            <div class="chips"><span>RAG</span><span>Text-to-SQL</span><span>Multi-agent routing</span><span>FastAPI</span><span>LangChain</span><span>pgvector</span><span>React</span><span>TypeScript</span></div>
+            <div class="actions">
+              <a class="btn" href="https://rag-demo-kip2vshe8-syed12.vercel.app/" target="_blank" rel="noopener noreferrer">Launch demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a class="btn line" href="https://github.com/syedusman-create/RAGDemo" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Source</a>
             </div>
-            <div class="project-art safety-art" aria-hidden="true">
-              <div class="scan-frame"></div>
-              <span class="person-dot"></span>
-              <span class="alert-ring"></span>
-              <p>SAFETY MONITORING<br />STATUS: ACTIVE</p>
+          </div>
+          <div class="case-body">
+            <div class="cs-row"><h4>Problem</h4><p>Teams keep answers in two places, documents and databases. People shouldn't need to know which one to ask, or how to write SQL.</p></div>
+            <div class="cs-row"><h4>What I built</h4><p>One assistant that routes each question to vector retrieval or validated SQL generation, then returns a grounded answer with charts and a trace of where the answer came from.</p></div>
+            <div class="cs-row"><h4>Key decision</h4><p>Show the receipts. An explainability panel names the source that answered and why, because a confident answer nobody can check is just a guess with good grammar.</p></div>
+            <div class="nerd-only arch" aria-label="Architecture">
+              <div class="node">router_service.py <small>intent classifier</small></div>
+              <div class="split"><div class="node">rag_service <small>pgvector</small></div><div class="node">sql_service <small>T-SQL</small></div></div>
+              <div class="node">explainability_service.py <small>+ VisualizationCard</small></div>
+              <p class="mono">ChatInterface.tsx · ExplainabilityPanel.tsx · VisualizationCard.tsx · MessageBubble.tsx</p>
             </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-meta">
+            <p class="kicker">Industry client project, E2E Rosh IT Solutions</p>
+            <h3>Industrial Safety Vision Platform</h3>
+            <p class="quip">Watches for drowsy drivers, wandering workers and leaking machines, so the safety officer can occasionally blink.</p>
+            <div class="chips"><span>Computer Vision</span><span>MediaPipe</span><span>Pose Estimation</span><span>FastAPI</span><span>REST APIs</span></div>
+          </div>
+          <div class="case-body">
+            <div class="cs-row"><h4>Problem</h4><p>Industrial sites need to catch fatigue, unsafe proximity, leaks and falls as they happen, not in next week's incident report.</p></div>
+            <div class="cs-row"><h4>What I built</h4><p>Computer vision modules for driver fatigue, worker proximity, oil leak detection and pose-based fall alerts, served as real-time APIs.</p></div>
+            <div class="cs-row nerd-only"><h4>Under the hood</h4><p>PERCLOS fatigue scoring on MediaPipe facial landmarks, pose-estimation fall detection, and FastAPI services returning inference over REST. Client details are anonymised, because NDAs are not a joke.</p></div>
+          </div>
+        </article>
+
+        <div class="grid">
+          <article class="tile">
+            <p class="kicker">Client website · Team build</p>
+            <h3>Renovara</h3>
+            <p>A client website my team and I built and demoed, with monthly maintenance after launch. That's a polite way of saying I'm on call.</p>
+            <p class="mono">Supabase · Groq</p>
           </article>
-          <article class="project-feature">
-            <div class="project-number">02</div>
-            <div class="project-content">
-              <p class="mono-label">Full-Stack LLM | RAG &amp; Text-to-SQL | Live Demo</p>
-              <h3>Enterprise Knowledge &amp; Analytics Copilot</h3>
-              <p>
-                A production-ready assistant merging document-grounded RAG with automated Text-to-SQL analytics. Uses intelligent query routing to direct prompts to vector stores or relational databases, returning dynamic business visualizations and structured execution details.
-              </p>
-              <div class="chip-row">
-                <span>RAG</span><span>Text-to-SQL</span><span>FastAPI</span><span>LangChain</span><span>pgvector</span><span>Supabase</span><span>React</span><span>TypeScript</span>
-              </div>
-              <div style="margin-top: 1.25rem;">
-                <a class="button" href="https://rag-demo-kip2vshe8-syed12.vercel.app/" target="_blank" rel="noopener noreferrer">Launch Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-              </div>
-            </div>
-            <div class="project-art copilot-art" aria-hidden="true">
-              <div class="art-router">
-                <span class="router-node">Router</span>
-                <div class="router-lines">
-                  <span class="line-branch"></span>
-                </div>
-              </div>
-              <div class="art-targets">
-                <span class="target-db"><i class="fa-solid fa-database"></i> SQL</span>
-                <span class="target-doc"><i class="fa-solid fa-file-lines"></i> RAG</span>
-              </div>
-              <div class="art-preview">
-                <div class="mini-chart">
-                  <span class="bar" style="height: 35%;"></span>
-                  <span class="bar" style="height: 70%;"></span>
-                  <span class="bar" style="height: 50%;"></span>
-                </div>
-                <div class="mini-stats">
-                  <span>98% Acc</span>
-                  <span>142ms</span>
-                </div>
-              </div>
-            </div>
+          <article class="tile">
+            <p class="kicker">Product · In testing</p>
+            <h3>Bakaya</h3>
+            <p>A payment checker for Meesho sellers. Built because "I think the money came through?" is not accounting.</p>
           </article>
-          <article class="project-row">
-            <div class="project-number">03</div>
-            <div>
-              <p class="mono-label">Python | Frappe | LLM | RAG</p>
-              <h3>ERP Internal Chatbot</h3>
-            </div>
-            <p>Plain-English HR, inventory, and finance queries inside ERPNext, designed within sandbox constraints.</p>
+          <article class="tile accent">
+            <p class="kicker">Content automation · 27K followers</p>
+            <h3>warriormen7</h3>
+            <p>A men's self-improvement Instagram page, now run by a pipeline: competitor research, scripts, AI voiceover, music and code-rendered video. I still pick the voice. Somebody has to have standards.</p>
+            <p class="mono nerd-only">Research → script → voiceover → music → HTML-to-video render → human review → publish</p>
           </article>
-          <article class="project-row">
-            <div class="project-number">04</div>
-            <div>
-              <p class="mono-label">Python | SQL Server | LLM</p>
-              <h3>Adventure Works SQL Chatbot</h3>
-            </div>
-            <p>Text-to-SQL assistant producing multi-table analytics and visual reports without manual SQL.</p>
+          <article class="tile">
+            <p class="kicker">Python · SQL Server · LLM</p>
+            <h3>Adventure Works SQL Chatbot</h3>
+            <p>Plain English in, multi-table analytics and charts out. Nobody had to write a single JOIN.</p>
+            <p class="mono nerd-only">Schema grounding · few-shot prompts · validated execution · sales, HR and production joins</p>
           </article>
-          <article class="project-row">
-            <div class="project-number">05</div>
-            <div>
-              <p class="mono-label">RAG | Node.js | MongoDB</p>
-              <h3>VTU Academic Chatbot</h3>
-            </div>
-            <p>Syllabus-specific assistant with notes retrieval, authentication, uploads, and moderation.</p>
+          <article class="tile">
+            <p class="kicker">Python · Frappe · RAG</p>
+            <h3>ERP Internal Chatbot</h3>
+            <p>HR, inventory and finance questions answered inside ERPNext, because nobody should need a training session to find their leave balance.</p>
+            <p class="mono nerd-only">Built within the ERP's sandbox constraints</p>
           </article>
-          <article class="project-row">
-            <div class="project-number">06</div>
-            <div>
-              <p class="mono-label">Flutter | TensorFlow Lite | MoveNet</p>
-              <h3>ScoutX Sports Analysis</h3>
-            </div>
-            <p>Mobile pose-analysis app for rep counting, form feedback, and sports performance assessment.</p>
+          <article class="tile">
+            <p class="kicker">RAG · Node.js · MongoDB</p>
+            <h3><a href="https://github.com/syedusman-create/VTU-Chatbot" target="_blank" rel="noopener noreferrer">VTU Academic Chatbot <i class="fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+            <p>Built on the prescribed textbooks. It knows them better than most of us did the night before the exam.</p>
+            <p class="mono nerd-only">Notes retrieval · authentication · uploads · moderation</p>
+          </article>
+          <article class="tile">
+            <p class="kicker">Flutter · TensorFlow Lite · MoveNet</p>
+            <h3>ScoutX Sports Analysis</h3>
+            <p>A mobile app that counts your reps and corrects your form. Unlike your gym buddy, it doesn't round up.</p>
+            <p class="mono nerd-only">On-device joint tracking · rep counting · posture feedback</p>
+          </article>
+          <article class="tile dashed">
+            <p class="kicker">Concept · Vision + RAG + SQL</p>
+            <h3>Football Match Analytics Copilot</h3>
+            <p>Upload match footage, track players and the ball, then ask "who was fastest on the counter-attack?" in plain English.</p>
+            <p class="mono nerd-only">Detection and tracking → pose and velocity → SQL metrics + RAG reports → grounded answers</p>
           </article>
         </div>
       </section>
 
-      <section id="football" class="framed-section section concept-section">
-        <div class="section-label"><span>03</span> Concept Case Study</div>
-        <div class="concept-layout">
-          <div>
-            <p class="mono-label">Computer Vision + Chatbot Intelligence</p>
-            <h2>Football Match<br /><em>Analytics Copilot</em></h2>
-            <p class="concept-copy">
-              A portfolio concept combining my computer vision and assistant work:
-              upload footage, detect players and the ball, track movement and velocity,
-              then ask questions about the match in plain English.
-            </p>
-            <div class="question-stack">
-              <span>"Which player had the fastest transition?"</span>
-              <span>"Show movement before the winning goal."</span>
-              <span>"Summarise the pressing pattern."</span>
-            </div>
-          </div>
-          <div class="pitch-panel">
-            <div class="pitch" aria-hidden="true">
-              <span class="player player-a"></span>
-              <span class="player player-b"></span>
-              <span class="player player-c"></span>
-              <span class="player player-d"></span>
-              <span class="ball"></span>
-              <span class="route"></span>
-            </div>
-            <div class="match-steps">
-              <span>Detect</span><i class="fa-solid fa-arrow-right"></i>
-              <span>Track</span><i class="fa-solid fa-arrow-right"></i>
-              <span>Analyse</span><i class="fa-solid fa-arrow-right"></i>
-              <span>Ask</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="framed-section section about-section">
-        <div class="section-label"><span>04</span> About</div>
-        <div class="about-layout">
-          <div class="about-intro">
-            <h2>An engineer interested in what models <em>do after training.</em></h2>
-            <p>
-              I build across machine learning and product development: from pose estimation
-              and real-time APIs to RAG pipelines and web experiences. I am currently completing
-              my B.E. in Artificial Intelligence &amp; Machine Learning at T John Institute of Technology.
-            </p>
-          </div>
-          <div class="resume-columns">
+      <!-- SKILLS -->
+      <section id="skills" class="band">
+        <div class="wrap">
+          <header class="head">
+            <h2>Skills</h2>
+            <p>Four areas, one person, an unreasonable number of browser tabs.</p>
+          </header>
+          <div class="skills">
             <article>
-              <p class="mono-label">Experience</p>
-              <h3>AI/ML Intern</h3>
-              <p>E2E Rosh IT Solutions</p>
-              <small>January 2026 - Present</small>
+              <h3>AI and LLM systems</h3>
+              <p>RAG that cites its homework, Text-to-SQL for people who'd rather not JOIN, and multi-agent routing that sends each question to the right place.</p>
+              <p class="mono">LangChain · pgvector · embeddings · prompt design · guardrails · evals · structured outputs</p>
             </article>
             <article>
-              <p class="mono-label">Education</p>
-              <h3>B.E. Artificial Intelligence &amp; ML</h3>
-              <p>T John Institute of Technology</p>
-              <small>2022 - 2026 | CGPA: 8.0 / 10</small>
+              <h3>Web development</h3>
+              <p>Full-stack sites and apps, so the model has somewhere to live: frontends people enjoy, APIs that stay up and databases that don't surprise anyone.</p>
+              <p class="mono">JavaScript · TypeScript · React · Node.js · FastAPI · Supabase · HTML · CSS</p>
             </article>
             <article>
-              <p class="mono-label">Certifications</p>
-              <ul>
-                <li>Data Structures &amp; Algorithms - NPTEL</li>
-                <li>NLP Fundamentals - Infosys Springboard</li>
-                <li>Machine Learning with Python - Innomatics Research Labs</li>
-              </ul>
+              <h3>Content automation</h3>
+              <p>Pipelines that research, script, voice, score and render short videos, with a human check before anything goes out. Turns out "post consistently" is an engineering problem.</p>
+              <p class="mono">AI voiceover · AI music · HTML-to-video rendering · competitor research · scripting</p>
+            </article>
+            <article>
+              <h3>Computer vision</h3>
+              <p>Detection, tracking, pose estimation and fatigue analysis that turn video into events you can act on.</p>
+              <p class="mono">MediaPipe · MoveNet · TensorFlow Lite · tracking · LSTM temporal models</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section closing-section">
-        <div class="closing-card">
-          <p class="mono-label">Open To Work | Freelance Projects</p>
-          <h2>From an idea to an intelligent product.<br /><em>Let us make it useful.</em></h2>
-          <p>I am available for AI/ML roles and projects involving assistants, data, or computer vision.</p>
-          <div class="closing-actions">
-            <a class="button" href="mailto:syed18usman18@gmail.com">Get In Touch <i class="fa-solid fa-arrow-right"></i></a>
-            <a href="https://github.com/syedusman-create" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/syed-usman-8a0903372" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <!-- USES -->
+      <section id="uses" class="wrap section">
+        <header class="head">
+          <h2>Uses: how I build with Claude</h2>
+          <p>I pair-program with an AI. It's very patient about my variable names. Here's the setup.</p>
+        </header>
+        <div class="uses">
+          <article>
+            <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+            <h3>Claude Code with custom skills</h3>
+            <p>A project setup with skills for building, design, security, SEO and AEO, so every new project starts with the same standards instead of the same mistakes.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-plug" aria-hidden="true"></i>
+            <h3>Connectors</h3>
+            <p>Claude wired into GitHub, Gmail, Google Drive and Canva, so it works with my real repos and files, not copy-pasted snippets.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-film" aria-hidden="true"></i>
+            <h3>Code-rendered video</h3>
+            <p>HyperFrames to turn HTML into finished video, which is how one person runs a content channel.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-pen-nib" aria-hidden="true"></i>
+            <h3>Content skills</h3>
+            <p>Skills for short-form scripts, hooks, captions, AI voiceover and music, plus competitor research before a single frame is made.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+            <h3>Agent workflows</h3>
+            <p>Several Claude sessions splitting one job into threads and reporting back. Basically a team stand-up, minus the standing.</p>
+          </article>
+          <article>
+            <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+            <h3>Human in the loop</h3>
+            <p>Nothing publishes, deploys or merges without my review. The AI drafts, I decide. That's the whole philosophy.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="band">
+        <div class="wrap">
+          <header class="head">
+            <h2>Questions recruiters ask</h2>
+            <p>Answered before you have to type them.</p>
+          </header>
+          <div class="faq">
+            <details>
+              <summary>Is he a fresher?</summary>
+              <p>On paper, yes. In practice I've been building AI products at E2E Rosh IT Solutions since January 2026, including work for an industry client, and I build client websites on the side.</p>
+            </details>
+            <details>
+              <summary>AI/ML or web developer?</summary>
+              <p>Both. A model is only useful once it's inside a product someone can open, so I build the product too.</p>
+            </details>
+            <details>
+              <summary>Does he hallucinate?</summary>
+              <p>Less than early language models did. That's the whole point of the retrieval step: answers come with the evidence attached.</p>
+            </details>
+            <details>
+              <summary>Can he work in a team?</summary>
+              <p>I build multi-agent systems and I built Renovara with a team, so getting several stubborn parties to agree on one answer is basically my day job.</p>
+            </details>
+            <details>
+              <summary>What's the catch?</summary>
+              <p>At some point I will explain RAG to you unprompted. I'm working on it.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- BACKGROUND -->
+      <section id="about" class="wrap section">
+        <header class="head">
+          <h2>Background</h2>
+          <p>The part that goes into the applicant tracking system.</p>
+        </header>
+        <div class="resume">
+          <article>
+            <p class="kicker">Experience</p>
+            <h3>AI/ML Engineer Intern</h3>
+            <p>E2E Rosh IT Solutions · January 2026 to present</p>
+            <p class="small">RAG systems, a Text-to-SQL analytics assistant over Microsoft SQL with multi-table joins and charts, multi-agent routing, computer vision safety modules and full-stack AI apps in Python, TypeScript and SQL.</p>
+          </article>
+          <article>
+            <p class="kicker">Education</p>
+            <h3>B.E. Artificial Intelligence &amp; Machine Learning</h3>
+            <p>T John Institute of Technology · 2022 to 2026</p>
+            <p class="small">CGPA 8.0 / 10</p>
+          </article>
+          <article>
+            <p class="kicker">Certifications</p>
+            <ul>
+              <li>Data Structures &amp; Algorithms, NPTEL</li>
+              <li>NLP Fundamentals, Infosys Springboard</li>
+              <li>Machine Learning with Python, Innomatics Research Labs</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="closing">
+        <div class="wrap">
+          <h2>Hire me before my chatbot applies for the job.</h2>
+          <p>I'm looking for teams building RAG, LLM, analytics, computer vision or AI content products, and I take on freelance websites. I reply to email promptly. Pun intended.</p>
+          <div class="actions">
+            <a class="btn invert" href="mailto:syed18usman18@gmail.com">syed18usman18@gmail.com <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="icon invert" href="https://github.com/syedusman-create" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a class="icon invert" href="https://www.linkedin.com/in/syed-usman-8a0903372" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div>
-        <a class="mark" href="#hero" aria-label="Syed Usman home">SU</a>
-        <p>Syed Usman<br />AI/ML Engineer &amp; Full-Stack Developer</p>
-      </div>
-      <div class="footer-links">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="technical.html">Developer View</a>
-        <a href="mailto:syed18usman18@gmail.com">Email</a>
-      </div>
-      <p>&copy; <span id="year"></span> Syed Usman. Bangalore, India.</p>
+    <footer class="foot wrap">
+      <p>&copy; <span id="year">2026</span> Syed Usman · Bangalore, India</p>
+      <p>Hand-built in HTML, CSS and JavaScript, with Claude as pair programmer. No templates were harmed.</p>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
