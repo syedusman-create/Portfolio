@@ -1,6 +1,6 @@
 // ---------- Mobile navigation ----------
 const navToggle = document.querySelector('.nav-toggle');
-const navList = document.querySelector('#primary-navigation');
+const navList = document.querySelector('#nav-list');
 
 const closeNav = () => {
   navToggle?.setAttribute('aria-expanded', 'false');
